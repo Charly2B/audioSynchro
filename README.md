@@ -3,11 +3,11 @@ Audio
 
 Recale automatiquement la piste audio française doublée sur ta vidéo anglaise — fini le son qui décroche de l'image.
 
-## Vidéo de présentation (1 min 42)
+## Vidéo de présentation
 
-[![Voir la présentation d'AudioSync sur YouTube](video/miniature.jpg)](https://youtu.be/YwKJjh4rS7Q)
+https://github.com/user-attachments/assets/dd5c4aee-8856-45f3-b4df-a633601b148d
 
-▶️ Sur YouTube : https://youtu.be/YwKJjh4rS7Q · ou en fichier : [video/AudioSync_demo.mp4](video/AudioSync_demo.mp4)
+Aussi sur YouTube : https://youtu.be/YwKJjh4rS7Q
 
 ## Ce que fait l'app
 
