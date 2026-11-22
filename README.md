@@ -7,7 +7,7 @@ Recale automatiquement la piste audio française doublée sur ta vidéo anglaise
 
 https://github.com/user-attachments/assets/dd5c4aee-8856-45f3-b4df-a633601b148d
 
-Aussi sur YouTube : https://youtu.be/YwKJjh4rS7Q
+Aussi sur YouTube : https://youtu.be/YwKJjh4rS7Q et sur Instagram : https://www.instagram.com/reel/DgCZNx3CaUp/
 
 ## Ce que fait l'app
 
@@ -18,5 +18,13 @@ Aussi sur YouTube : https://youtu.be/YwKJjh4rS7Q
 - Indique un niveau de confiance sur la synchro trouvée.
 - Ajustement manuel possible (curseur ±10 s, boutons de précision) pour affiner.
 - Sortie en MKV ou MP4, dans le dossier de destination de ton choix.
+- VF accélérée (25 images/s) détectée et corrigée automatiquement.
+- File d'attente : une saison entière d'un coup, épisodes appariés par S01E01 / 1x01.
+- Source française à plusieurs pistes : la piste française est choisie toute seule.
+- Le fichier exporté garde le nom de la vidéo anglaise (pratique pour Plex).
+
+## Télécharger
+
+`AudioSync.zip` contient l'application (version du 16/10/2026, macOS 26.4 ou plus récent). Elle n'est pas notariée : au premier lancement, clic droit → Ouvrir.
 
 Une question, une idée ? ditel@wanadoo.fr
